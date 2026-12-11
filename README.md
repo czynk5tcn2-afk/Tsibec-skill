@@ -2,6 +2,8 @@
 
 A searchable, static reference for AI skills, built for the *Behind the Screen* showcase. Look up a situation, find a command or prompt, and browse examples for software engineering, writing, research, and automation. The page follows your system's light or dark appearance.
 
+中文：给 AI 写 skill 的速查卡。按场景搜命令和提示词，一键复制，不用装任何东西。
+
 ## Run locally
 
 Run these commands from the directory containing this README. With Python 3 installed, serve the site and open <http://localhost:8000>.
